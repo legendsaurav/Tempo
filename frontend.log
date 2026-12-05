@@ -1,0 +1,16 @@
+Re-optimizing dependencies because lockfile has changed
+
+  [32m[1mVITE[22m v5.4.21[39m  [2mready in [0m[1m3584[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://10.138.230.216:[1m5173[22m/[39m
+[2m11:44:35 am[22m [36m[1m[vite][22m[39m [32m.env changed, restarting server...[39m
+Re-optimizing dependencies because lockfile has changed
+[2m11:44:37 am[22m [36m[1m[vite][22m[39m server restarted.
+[2m12:40:01 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/index.tsx[22m
+[2m12:40:15 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/index.tsx[22m
+[2m12:41:05 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/index.tsx[22m
+[2m12:42:03 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/index.tsx[22m
+[2m12:56:38 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/index.tsx[22m
+[2m12:56:52 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/index.tsx[22m
+[2m12:57:04 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/index.tsx[22m

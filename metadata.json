@@ -1,0 +1,6 @@
+{
+  "name": "Career Booster",
+  "description": "IIT Ropar career, research, internship, and AI interview preparation platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
